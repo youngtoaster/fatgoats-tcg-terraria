@@ -30,6 +30,7 @@ $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $RepoUrlZip   = "https://github.com/youngtoaster/fatgoats-tcg-terraria/archive/refs/heads/main.zip"
+$ModReleases  = "https://api.github.com/repos/youngtoaster/fatgoats-tcg-terraria/releases/latest"
 $TmlReleases  = "https://api.github.com/repos/tModLoader/tModLoader/releases/latest"
 $ModName      = "FatGoatsTCG"
 $TmlDataRoot  = Join-Path ([Environment]::GetFolderPath("MyDocuments")) "My Games\Terraria\tModLoader"
@@ -239,6 +240,32 @@ function Install-ModSource {
     return $dest
 }
 
+function Install-PrebuiltTmod {
+    Write-Log "Checking latest GitHub release for pre-built $ModName.tmod..." "STEP"
+    $destTmod = Join-Path $ModsDir "$ModName.tmod"
+    if ($DryRun) {
+        Write-Log "[DRY-RUN] Would download pre-built $ModName.tmod -> $destTmod" "WARN"
+        return $true
+    }
+    try {
+        $headers = @{ "User-Agent" = "FatGoatsTCG-Installer" }
+        $rel = Invoke-RestMethod -Uri $ModReleases -Headers $headers -ErrorAction Stop
+        $asset = $rel.assets | Where-Object { $_.name -eq "$ModName.tmod" } | Select-Object -First 1
+        if ($asset) {
+            New-Item -ItemType Directory -Path $ModsDir -Force | Out-Null
+            Write-Log "Downloading pre-built $($asset.name) ($($rel.tag_name))..."
+            Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $destTmod -UseBasicParsing
+            if (Test-Path $destTmod) {
+                Write-Log "Installed pre-built $destTmod!" "OK"
+                return $true
+            }
+        }
+    } catch {
+        Write-Log "Could not fetch pre-built .tmod ($($_.Exception.Message)); will build from source instead." "WARN"
+    }
+    return $false
+}
+
 function Enable-ModInJson {
     param([string]$Name)
     Write-Log "Enabling $Name in Mods\enabled.json..." "STEP"
@@ -363,8 +390,12 @@ function Invoke-InstallPipeline {
         Set-Progress 82 "Enabling mod in enabled.json..."
         Enable-ModInJson -Name $ModName
 
-        Set-Progress 90 "Compiling FatGoatsTCG.tmod..."
-        if ($tmlDir -and ($DryRun -or (Test-Path (Join-Path $tmlDir "tModLoader.dll")))) {
+        Set-Progress 88 "Installing pre-built $ModName.tmod..."
+        $prebuilt = Install-PrebuiltTmod
+        if ($prebuilt) {
+            $result.Built = $true
+        } elseif ($tmlDir -and ($DryRun -or (Test-Path (Join-Path $tmlDir "tModLoader.dll")))) {
+            Set-Progress 92 "Compiling FatGoatsTCG.tmod..."
             $result.Built = Build-ModWithTModLoader -TmlDir $tmlDir -ModSourceDir $modDest
         } else {
             Write-Log "Skipping compilation until tModLoader finishes installing. Mod source is already staged in ModSources and pre-enabled!" "WARN"

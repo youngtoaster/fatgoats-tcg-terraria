@@ -9,8 +9,8 @@ using System.Windows.Forms;
 [assembly: AssemblyDescription("Installs .NET 8 SDK, tModLoader 1.4.4, FatGoatsTCG mod, compiles and enables it.")]
 [assembly: AssemblyCompany("youngtoaster")]
 [assembly: AssemblyProduct("FatGoats TCG Terraria Installer")]
-[assembly: AssemblyVersion("20.0.0.0")]
-[assembly: AssemblyFileVersion("20.0.0.0")]
+[assembly: AssemblyVersion("20.0.1.0")]
+[assembly: AssemblyFileVersion("20.0.1.0")]
 
 namespace FatGoatsTCGInstaller
 {
