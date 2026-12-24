@@ -5,12 +5,12 @@ using System.Reflection;
 using System.Text;
 using System.Windows.Forms;
 
-[assembly: AssemblyTitle("FatGoats TCG All-in-One Installer")]
+[assembly: AssemblyTitle("FatGoats TCG Full Setup (Everything Installer)")]
 [assembly: AssemblyDescription("Installs .NET 8 SDK, tModLoader 1.4.4, FatGoatsTCG mod, compiles and enables it.")]
 [assembly: AssemblyCompany("youngtoaster")]
-[assembly: AssemblyProduct("FatGoats TCG Terraria Installer")]
-[assembly: AssemblyVersion("20.0.2.0")]
-[assembly: AssemblyFileVersion("20.0.2.0")]
+[assembly: AssemblyProduct("FatGoats TCG Full Setup Installer")]
+[assembly: AssemblyVersion("20.0.3.0")]
+[assembly: AssemblyFileVersion("20.0.3.0")]
 
 namespace FatGoatsTCGInstaller
 {
