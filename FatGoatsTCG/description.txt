@@ -1,0 +1,10 @@
+FatGoats TCG — Terraria (tModLoader 1.4.4) Port of FatGoats TCG Minecraft Forge v20.0.0!
+
+Features:
+- All 48 Unique Trading Cards with original 512x684 artwork, holographic Foil sheen, PSA 1-10 Grading, Card Sleeves, and Prismatic ★1-★3 Prestige!
+- Duel Rules 2.0: Energy system, 13 elemental SKILLs, 7 status effects (BURN, REGEN, CURSE, HASTE, STUN, SHIELD, THORNS), 5 rotating Weather phases, Squad Tag Synergy, Speed Crits, Quick Dodge, Sudden-Death Overtime & Rival Tiers (Rookie Goat, Champion Goat, Mythic Boss)!
+- Collector's Vault Binder (B): Browse, search, filter, inspect lore, manage your 3-card Squad, and forge missing cards with Goat Shards!
+- Elemental Relic Staff: Socket any card to channel its passive Terraria buffs and fire elemental Relic Blasts (with Ultimate Sky Finishers on Mythic/Secret Rares)!
+- World Companions & Orbiting Holo-Drone: Summon floating companions (G / Shift+Right-Click) and deploy a magnetic Holo-Drone!
+- Eclipse Coliseum Stadium Kit & 27 Placeable Arena/Arcade Stations (Duel Arena, Vending Stand, Gacha Machine, Fusion Anvil, Claw Machine, Prize Wheel, Foil Chamber, Summon Altar, Prestige Shrine, Streak Kiosk, Bounty Board & more)!
+- Booster, God & Chaos Packs with overhead Sky Showcase explosions, Fairy Grading Slabs, Airdrop Flares, Scratch-Off Tickets, Cosmic Card Meteors, and the Wandering Card Merchant Town NPC!

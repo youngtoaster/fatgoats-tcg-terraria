@@ -1,0 +1,11 @@
+# Build & IDE outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.csproj.user
+*.sln.docstates
+*.tmod
+.DS_Store
+Thumbs.db

@@ -1,0 +1,274 @@
+Mods: {
+	FatGoatsTCG: {
+		Buffs: {
+			DuelWinnerBuff: {
+				DisplayName: Duel Winner Aura
+				Description: Victorious! +10% damage and +12% movement speed.
+			}
+			DuelLoserBuff: {
+				DisplayName: Duel Defeat Aura
+				Description: Shaken from defeat — rematch at the Duel Arena!
+			}
+			CardDroneBuff: {
+				DisplayName: Card Holo-Drone
+				Description: Orbiting Holo-Drone magnetically pulls nearby dropped items.
+			}
+			CompanionBuff: {
+				DisplayName: World Companion
+				Description: Your summoned FatGoats card companion follows beside you.
+			}
+		}
+
+		NPCs: {
+			CardMerchantNPC: {
+				DisplayName: Card Merchant
+				TownNPCMood: {
+					Content: Crisp foils, sunny skies — a great day to rip packs!
+					NoHome: Even a wandering dealer needs a cozy Vault to stash his God Packs.
+					FarFromHome: Gotta get back to my shop display!
+					LoveSpace: Plenty of room for an Eclipse Coliseum right here!
+					DislikeCrowded: Careful, too many elbows near the mint-condition slabs.
+					HateCrowded: My PSA 10s are getting smudged! Give me some space!
+					LikeNPC_Princess: Such refined taste in holographic collectibles!
+				}
+			}
+		}
+
+		Items: {
+			BoosterPackItem: {
+				DisplayName: Booster Pack
+				Tooltip:
+					'''
+					Contains 3 FatGoats cards + 15◆ Goat Shards
+					Guaranteed Ultra Rare+ in Slot 3!
+					Use to launch a Sky Showcase reveal!
+					'''
+			}
+			GodPackItem: {
+				DisplayName: Celestial God Pack
+				Tooltip:
+					'''
+					3 Guaranteed ALL-FOIL Legendary / Mythic / Secret cards!
+					+50◆ Goat Shards & Sky Showcase reveal!
+					'''
+			}
+			ChaosPackItem: {
+				DisplayName: Chaos Roulette Pack
+				Tooltip:
+					'''
+					1 Pre-Graded (PSA 1-10) + 1 Foil + 1 Wild Card!
+					+25◆ Goat Shards & Sky Showcase reveal!
+					'''
+			}
+			TradingCardBookItem: {
+				DisplayName: Collector's Vault Binder
+				Tooltip:
+					'''
+					Opens the FatGoats Collector's Vault Binder!
+					Hotkey: [B]
+					'''
+			}
+			RelicStaffItem: {
+				DisplayName: Elemental Relic Staff
+				Tooltip:
+					'''
+					The sole way to wield a card's passive & active powers!
+					Right-click to socket/swap a card from your inventory.
+					Left-click fires an Elemental Relic Blast!
+					'''
+			}
+			AstralCrownItem: {
+				DisplayName: Astral Crown
+				Tooltip:
+					'''
+					Reward of the Master Collector (48/48 Cards!)
+					Use to illuminate a halo of stars.
+					'''
+			}
+			CardSlabItem: {
+				DisplayName: Card Grading Slab
+				Tooltip: Grades any raw card from PSA 1 to GEM MT 10!
+			}
+			GoldenSlabItem: {
+				DisplayName: Golden Master Slab
+				Tooltip: Guarantees PSA 8 to GEM MT 10 grading!
+			}
+			CardRestorerItem: {
+				DisplayName: Card Minting Cream
+				Tooltip: Repairs creases and upgrades any PSA 1-9 card by +1!
+			}
+			FoilSprayItem: {
+				DisplayName: Holographic Foil Spray
+				Tooltip: Coats any un-foiled card in shimmering holographic foil!
+			}
+			CardSleeveItem: {
+				DisplayName: Card Protector Sleeve
+				Tooltip: Wraps a raw card in a sleeve (guarantees minimum PSA 5 when graded)!
+			}
+			CardCrackerItem: {
+				DisplayName: Card Cracker
+				Tooltip: Cracks open any graded slab back to Raw condition!
+			}
+			CardDuplicatorItem: {
+				DisplayName: Card Duplicator
+				Tooltip: Clones an exact copy of any card (keeps Foil, PSA, Sleeve & Prestige)!
+			}
+			ShardPouchItem: {
+				DisplayName: Goat Shard Pouch
+				Tooltip: Crack open for +100◆ Goat Shards!
+			}
+			MerchantBellItem: {
+				DisplayName: Merchant Summon Bell
+				Tooltip: Summons the Wandering Card Merchant NPC!
+			}
+			CardMagnetItem: {
+				DisplayName: Lucky Collector Magnet
+				Tooltip: Pulls nearby dropped items and grants Luck & Swiftness!
+			}
+			PartyPopperItem: {
+				DisplayName: TCG Confetti Cannon
+				Tooltip: Blasts a harmless confetti burst to celebrate pulls & duel wins!
+			}
+			AirdropFlareItem: {
+				DisplayName: Supply Airdrop Flare
+				Tooltip: Calls down a golden parachute TCG Supply Crate packed with loot!
+			}
+			ScratchTicketItem: {
+				DisplayName: Lucky Scratch-Off Ticket
+				Tooltip: 3-stage scratch ticket for Shards, Slabs, Foil Spray, or God Packs!
+			}
+			MeteorBeaconItem: {
+				DisplayName: Cosmic Card Meteor Beacon
+				Tooltip: Calls down a blazing Cosmic Meteor containing a Foil Mythic/Secret + 150◆!
+			}
+			CardDroneItem: {
+				DisplayName: Orbiting Card Holo-Drone
+				Tooltip: Toggles a hovering magnetic drone that pulls dropped items!
+			}
+			AdminBookItem: {
+				DisplayName: Admin Command Tome
+				Tooltip: Grants +500◆ Shards and 1 Celestial God Pack.
+			}
+			TradeScrollItem: {
+				DisplayName: Card Exchange Scroll
+				Tooltip: Opens the Card Merchant's Shard Exchange from anywhere!
+			}
+			DuelStadiumKitItem: {
+				DisplayName: Eclipse Coliseum Stadium Kit
+				Tooltip: Constructs a grand 31x16 Eclipse Coliseum arena around you!
+			}
+			DuelArenaItem: {
+				DisplayName: Duel Arena Table
+				Tooltip: Place and right-click to battle under Duel Rules 2.0!
+			}
+			VendingStandItem: {
+				DisplayName: Vending Stand
+				Tooltip: Place and right-click to open the Shard Exchange!
+			}
+			GachaMachineItem: {
+				DisplayName: Gacha Machine
+				Tooltip: Right-click (60◆) to spin for Booster, Chaos, Foil Spray, or God Packs!
+			}
+			FusionAnvilItem: {
+				DisplayName: Fusion Anvil
+				Tooltip: Place and right-click to forge cards in your Vault Binder!
+			}
+			HallOfFameItem: {
+				DisplayName: Hall of Fame Display
+				Tooltip: Decorative trophy display for your Collector's Hall.
+			}
+			CardDisplayStandItem: {
+				DisplayName: Card Display Stand
+				Tooltip: Decorative stand for your Collector's Hall.
+			}
+			ClawMachineItem: {
+				DisplayName: Claw Machine
+				Tooltip: Right-click (45◆) to grab a Booster or Chaos Pack!
+			}
+			PrizeWheelItem: {
+				DisplayName: Wheel of Goats
+				Tooltip: Right-click (50◆) to spin for Packs, Foil Spray, or Shards!
+			}
+			FoilChamberItem: {
+				DisplayName: Foil Infusion Chamber
+				Tooltip: Right-click (120◆) for an 80% chance to add Foil safely!
+			}
+			SummonAltarItem: {
+				DisplayName: Dragon Summon Altar
+				Tooltip: Right-click (250◆) for a guaranteed Foil Mythic or Secret Rare!
+			}
+			PrestigeShrineItem: {
+				DisplayName: Prismatic Prestige Shrine
+				Tooltip: Right-click (150◆) to ascend a card to Prismatic ★1-★3!
+			}
+			StreakKioskItem: {
+				DisplayName: Daily Streak Kiosk
+				Tooltip: Right-click daily for escalating Shards & Day 7 God Pack jackpot!
+			}
+			BountyBoardItem: {
+				DisplayName: Bounty Wanted Board
+				Tooltip: Decorative board for your Collector's Hall.
+			}
+			AuctionPodiumItem: {
+				DisplayName: Live Auction Podium
+				Tooltip: Decorative podium for your Collector's Hall.
+			}
+			HoloDummyItem: {
+				DisplayName: Holographic Training Bot
+				Tooltip: Decorative training dummy for your Arena.
+			}
+			BoosterRackItem: {
+				DisplayName: Booster Box Dispenser
+				Tooltip: Decorative retail counter for your Collector's Hall.
+			}
+			AppraisalDeskItem: {
+				DisplayName: Card Appraisal Lamp
+				Tooltip: Decorative appraisal desk for your Collector's Hall.
+			}
+			PackRipperItem: {
+				DisplayName: Pack Ripper Guillotine
+				Tooltip: Decorative pack cutter for your Collector's Hall.
+			}
+			TradeTableItem: {
+				DisplayName: Diegetic Trade Table
+				Tooltip: Decorative two-sided trading table.
+			}
+			CardVaultItem: {
+				DisplayName: Card Vault Safe
+				Tooltip: Decorative armored vault safe.
+			}
+			TournamentBoardItem: {
+				DisplayName: Tournament Bracket Board
+				Tooltip: Decorative bracket board for your Coliseum.
+			}
+			DeckPortalItem: {
+				DisplayName: Card-Scanner Archway
+				Tooltip: Decorative glowing archway.
+			}
+			PackCannonItem: {
+				DisplayName: Party Pack Mortar Cannon
+				Tooltip: Decorative mortar cannon.
+			}
+			ShowcaseRingItem: {
+				DisplayName: 360° Museum Holo Carousel
+				Tooltip: Decorative rotating display case.
+			}
+			WalkoutGateItem: {
+				DisplayName: Duelist Walkout Pyro Tunnel
+				Tooltip: Decorative entrance gate.
+			}
+			PhotoBoothItem: {
+				DisplayName: Holo Photo Booth
+				Tooltip: Decorative photo booth.
+			}
+		}
+
+		Projectiles: {
+			RelicBlastProjectile.DisplayName: Elemental Relic Blast
+			WorldCompanionProjectile.DisplayName: Card Companion
+			CardDroneProjectile.DisplayName: Card Holo-Drone
+			AirdropCrateProjectile.DisplayName: TCG Supply Crate
+			CardMeteorProjectile.DisplayName: Cosmic Card Meteor
+		}
+	}
+}
