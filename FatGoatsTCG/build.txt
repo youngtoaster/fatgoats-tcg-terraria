@@ -1,6 +1,6 @@
 displayName = FatGoats TCG
 author = youngtoaster
-version = 20.0.1
+version = 20.0.2
 homepage = https://github.com/youngtoaster/fatgoats-tcg-forge
 includeSource = true
 hideCode = false

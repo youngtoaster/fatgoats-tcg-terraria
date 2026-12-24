@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.png" alt="FatGoats TCG Logo" width="280" />
+</p>
+
 # FatGoats TCG — Terraria (tModLoader 1.4.4) Port
 
 Faithful Terraria port of [`youngtoaster/fatgoats-tcg-forge`](https://github.com/youngtoaster/fatgoats-tcg-forge) **v20.0.0**!
