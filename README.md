@@ -21,7 +21,23 @@ Faithful Terraria port of [`youngtoaster/fatgoats-tcg-forge`](https://github.com
 - **`R`** — Flip held card / Toggle Duel Rules 2.0 cheat-sheet inside duels
 - **`G`** (or **Shift + Right-Click** holding a card) — Summon / Recall floating World Companion
 
-## How to Build & Play in Terraria (tModLoader 1.4.4)
+## One-Click All-in-One Installer (Recommended)
+Run **`Install-FatGoatsTCG.bat`** (opens the dark gold-trimmed FatGoats TCG Installer GUI) — it automatically:
+1. Detects your **Terraria** installation across all Steam libraries & GOG (requires a legitimate copy of Terraria; opens Steam if missing).
+2. Installs **Microsoft .NET 8.0 SDK** (`winget` or official Microsoft `dotnet-install.ps1` fallback) if missing.
+3. Detects **tModLoader 1.4.4** (or installs it via Steam's free `steam://install/1281930`, or optionally downloads the official standalone release from GitHub).
+4. Installs `FatGoatsTCG` into `Documents\My Games\Terraria\tModLoader\ModSources\FatGoatsTCG`.
+5. Auto-enables `FatGoatsTCG` in `Mods\enabled.json`.
+6. Compiles `FatGoatsTCG.tmod` with tModLoader's compiler and offers a one-click **Launch tModLoader** button!
+
+**Or run from PowerShell (no clone needed):**
+```powershell
+iwr https://raw.githubusercontent.com/youngtoaster/fatgoats-tcg-terraria/main/installer/Install-FatGoatsTCG.ps1 -OutFile "$env:TEMP\Install-FatGoatsTCG.ps1"; & "$env:TEMP\Install-FatGoatsTCG.ps1" -Gui
+```
+
+**Installer Flags:** `-Gui` (windowed), `-Cli` (terminal), `-DryRun` (preview only), `-UseGitHubTML` (prefer official GitHub standalone tModLoader), `-Silent`, `-SkipLaunch`.
+
+## Manual Build & Play in Terraria (tModLoader 1.4.4)
 1. Install **Terraria** and **tModLoader (1.4.4)** on Steam (and launch tModLoader once so it generates `tModLoader.targets`).
 2. Copy the `FatGoatsTCG` folder into:
    ```
